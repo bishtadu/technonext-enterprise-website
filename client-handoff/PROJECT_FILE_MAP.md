@@ -1,0 +1,22 @@
+# Project File Map
+
+- `app/page.tsx`: Homepage sections
+- `app/about/page.tsx`: About page
+- `app/services/page.tsx`: Services page
+- `app/logistics-solutions/page.tsx`: Logistics solutions page
+- `app/software-development/page.tsx`: Software development page
+- `app/freight-technology/page.tsx`: Freight technology page
+- `app/industries/page.tsx`: Industries page
+- `app/careers/page.tsx`: Careers page
+- `app/blog/page.tsx`: Blog listing
+- `app/blog/[slug]/page.tsx`: Blog detail page
+- `app/contact/page.tsx`: Contact page
+- `app/api/contact/route.ts`: Contact form endpoint
+- `components/site-header.tsx`: Header and navigation
+- `components/premium-hero.tsx`: Homepage hero/dashboard visual
+- `components/lead-form.tsx`: Lead form
+- `components/site-footer.tsx`: Footer
+- `lib/site-data.ts`: Primary content source
+- `styles/globals.css`: Design system and global styles
+- `next.config.mjs`: Next.js and security headers
+- `vercel.json`: Vercel build configuration
